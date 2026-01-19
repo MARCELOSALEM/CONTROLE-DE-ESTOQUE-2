@@ -1,0 +1,7 @@
+{
+  "name": "SEASAFETY - CONTROLE DE ESTOQUE 2 JAN 26 ",
+  "description": "Uma plataforma avançada de gestão de estoque e logística para o setor marítimo, focada em segurança e precisão.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
